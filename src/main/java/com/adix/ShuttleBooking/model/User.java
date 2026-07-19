@@ -12,6 +12,16 @@ public class User {
     private String lastName;
     private String number;
 
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+
+    private String password;
+
     public String getLastName() {
         return lastName;
     }
